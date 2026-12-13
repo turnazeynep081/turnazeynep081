@@ -10,3 +10,5 @@ reconciliation tooling. Node.js / Go.
   standalone payout reconciliation extracted from the same dataset.
 - [heleket_webhook_events.sql](https://gist.github.com/turnazeynep081/11e8f3add691d0b60ff23758adfe588d) —
   archive schema for the webhook dataset.
+- [payouts-ledger-sample.csv](https://gist.github.com/turnazeynep081/7e66acf0f7c73714413f77a9be33781a) —
+  payout journal sample with its discrepancies, cut from the same export.
