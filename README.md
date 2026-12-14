@@ -13,3 +13,5 @@ reconciliation tooling. Node.js / Go.
   archive schema for the webhook dataset.
 - [payouts-ledger-sample.csv](https://gist.github.com/turnazeynep081/7e66acf0f7c73714413f77a9be33781a) —
   payout journal sample with its discrepancies, cut from the same export.
+
+Payment links are best opened on the phone that will pay — the wallet hand-off works there on every supported network; a desktop browser needs an extension and adds friction.
