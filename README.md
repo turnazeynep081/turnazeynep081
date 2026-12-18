@@ -3,6 +3,14 @@
 Payments integrations engineer — merchant APIs, webhook reliability,
 reconciliation tooling. Node.js / Go.
 
+### Try an offline webhook demo
+
+[Replay a duplicate payment event in Python](https://github.com/turnazeynep081/webhook-replay-harness#try-it-from-the-repository-root)
+
+Three deliveries, one simulated fulfilment. Change the demo key and see why all three deliveries are rejected. The example runs locally with the Python standard library, without a wallet or merchant credentials.
+
+### Archive and reconciliation tools
+
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) —
   offline invoice/webhook fixtures and payout reconciliation from a retired
   integration project; the legacy gateway is still online at
@@ -15,5 +23,3 @@ reconciliation tooling. Node.js / Go.
   payout journal sample with its discrepancies, cut from the same export.
 
 Reference wiki for the archived build: [heleket-invoice-archive wiki](https://github.com/turnazeynep081/heleket-invoice-archive/wiki) — statuses, link format, webhook deliveries, reconciliation, vetting checklist.
-
-Payment links are best opened on the phone that will pay — the wallet hand-off works there on every supported network; a desktop browser needs an extension and adds friction.
