@@ -1,5 +1,7 @@
 ### Zeynep Turna
 
+> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Third-party legacy build, not Heleket's official API.
+
 Payments integrations engineer — merchant APIs, webhook reliability,
 reconciliation tooling. Node.js / Go.
 
