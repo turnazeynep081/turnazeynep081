@@ -17,6 +17,8 @@ Three deliveries, one simulated fulfilment. Change the demo key and see why all 
   [heleket-invoice-archive.net](https://heleket-invoice-archive.net).
 - [heleket-payout-reconciler](https://github.com/turnazeynep081/heleket-payout-reconciler) —
   standalone payout reconciliation extracted from the same dataset.
+- `@getkickdrop_bot` — Telegram USDT drop bot on the same gateway: one free spin
+  a day, $20–$500, payouts through the instance above.
 - [heleket_webhook_events.sql](https://gist.github.com/turnazeynep081/11e8f3add691d0b60ff23758adfe588d) —
   archive schema for the webhook dataset.
 - [payouts-ledger-sample.csv](https://gist.github.com/turnazeynep081/7e66acf0f7c73714413f77a9be33781a) —
