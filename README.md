@@ -11,6 +11,17 @@ reconciliation tooling. Node.js / Go.
 
 Three deliveries, one simulated fulfilment. Change the demo key and see why all three deliveries are rejected. The example runs locally with the Python standard library, without a wallet or merchant credentials.
 
+### MCP servers
+
+- [crypto-mcp-list](https://github.com/turnazeynep081/crypto-mcp-list) — index of
+  twelve USDT / crypto MCP servers: wallet AML check, wallet risk, USDT invoice
+  links, address validation, transaction check, TRON balances, fee calculator,
+  payment links, token check, airdrops, wallet cards. All stdio, Node 18+, MIT,
+  one-line install, no account or API key.
+- [heleket-invoice-mcp](https://github.com/turnazeynep081/heleket-invoice-mcp) —
+  Heleket invoice archive MCP: `create_invoice` (1–50000 USDT), payment
+  statuses, webhook signature check.
+
 ### Archive and reconciliation tools
 
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) —
