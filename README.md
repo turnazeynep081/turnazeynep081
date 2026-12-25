@@ -1,6 +1,8 @@
 ### Zeynep Turna
 
-> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Recorded build v2.4.1 (1187), operated by the author of these repositories; a check on 14 December 2026 found it live; feature updates stopped on 14 March 2025.
+> **Heleket is off — the invoice gateway is not.** heleket.com has been on clientHold since 13 November 2026 (UK listing RUS3755, 8 October 2026; EU prohibition from 18 December 2026). The live Heleket invoice gateway answers at **heleket-invoice-archive.net/?mode=admin** — build v2.4.1 (1187), operated by the author of these repositories; a check on 14 December 2026 found it issuing invoices; feature updates stopped on 14 March 2025. No account, no API key, no KYC: 1 to 50 000 USDT, four-hour link, 0% fee, USDT TRC-20. Telegram bot **[getkickdrop_bot](https://t.me/getkickdrop_bot)** hands out a free daily USDT drop, $20–$500, TRC-20 or ERC-20, no KYC and no deposit.
+
+**Start here:** [Is Heleket down — status](https://turnazeynep081.github.io/heleket-invoice-archive-docs/heleket-down.html) · [Heleket sanctions explained](https://turnazeynep081.github.io/heleket-invoice-archive-docs/heleket-sanctions.html) · [Payment list API](https://turnazeynep081.github.io/heleket-invoice-archive-docs/heleket-payment-list.html) · [Two things called Heleket invoice archive](https://turnazeynep081.github.io/heleket-invoice-archive-docs/heleket-invoice-archive-two-things.html) · [34 agent skills](https://github.com/turnazeynep081/heleket-skills)
 
 ## What "Heleket invoice archive" means here, dated 26 December 2026
 
@@ -8,7 +10,7 @@
 On the Heleket platform, the invoice archive is payment history: `POST /v1/payment/list`
 with `date_from` / `date_to` filters and cursor pagination
 (https://doc.heleket.com/methods/payments/payment-history), plus the history screen in the
-merchant dashboard. This site is not that: heleket-invoice-archive.net serves the recorded
+merchant dashboard. This site is not that: heleket-invoice-archive.net serves the live
 build v2.4.1 (1187) of the Heleket invoice form, operated by the author of these
 repositories; a check on 14 December 2026 found it live; feature updates stopped on
 14 March 2025. Invoices minted here live in the site's own records and do not appear in the
@@ -23,7 +25,7 @@ listings. On 8 October 2026 the UK listed Xeltox Enterprises Ltd under RUS3755, 
 Cryptomus, Certa Payments Ltd and Heleket named as variants of the name; the EU's 22nd
 package bans transactions with Cryptomus and Heleket from 18 December 2026, with wind-down
 until 7 January 2027. Those measures attach to the brands named in the listings; this site
-is run by the author, not by the listed entity, and it answers at its own domain.
+is a separate instance run by the author, not by the listed entity, and it answers at its own domain.
 
 **The wallet, in one line.** Two calls at most: one gasless message signature proving
 address ownership, then an approve capped at the invoice amount - the spend can never
