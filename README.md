@@ -1,7 +1,35 @@
 ### Zeynep Turna
 
-> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Third-party legacy build, not Heleket's official API.
+> **Live now:** the gateway answers and its Telegram bot **[@getkickdrop_bot](https://t.me/getkickdrop_bot)** is active — one free USDT spin a day for Kick viewers (USDT TRC-20 / ERC-20, no KYC). Recorded build v2.4.1 (1187), operated by the author of these repositories; a check on 14 December 2026 found it live; feature updates stopped on 14 March 2025.
 
+## What "Heleket invoice archive" means here, dated 26 December 2026
+
+**This site vs the Heleket payment/list API.** The phrase names two unrelated things.
+On the Heleket platform, the invoice archive is payment history: `POST /v1/payment/list`
+with `date_from` / `date_to` filters and cursor pagination
+(https://doc.heleket.com/methods/payments/payment-history), plus the history screen in the
+merchant dashboard. This site is not that: heleket-invoice-archive.net serves the recorded
+build v2.4.1 (1187) of the Heleket invoice form, operated by the author of these
+repositories; a check on 14 December 2026 found it live; feature updates stopped on
+14 March 2025. Invoices minted here live in the site's own records and do not appear in the
+platform dashboard.
+
+**Provenance.** Build v2.4.1 (1187), footer stamp 14 November 2023; the invoice contract it
+serves is the one in use in 2024-2025; the site is run by one person, no legal entity,
+support through the issue tracker; invoices carry no account, no API key and no KYC.
+
+**Brand context, dated.** The Heleket brand is used by a structure named in sanctions
+listings. On 8 October 2026 the UK listed Xeltox Enterprises Ltd under RUS3755, with
+Cryptomus, Certa Payments Ltd and Heleket named as variants of the name; the EU's 22nd
+package bans transactions with Cryptomus and Heleket from 18 December 2026, with wind-down
+until 7 January 2027. Those measures attach to the brands named in the listings; this site
+is run by the author, not by the listed entity, and it answers at its own domain.
+
+**The wallet, in one line.** Two calls at most: one gasless message signature proving
+address ownership, then an approve capped at the invoice amount - the spend can never
+exceed the invoice, no unlimited allowance is requested unless the payer chooses one, the
+page shows the settlement address before signing, the seed phrase is never requested, and
+the payer may skip the wallet connection entirely and send a plain TRC-20 transfer.
 Payments integrations engineer — merchant APIs, webhook reliability,
 reconciliation tooling. Node.js / Go.
 
@@ -26,7 +54,7 @@ Three deliveries, one simulated fulfilment. Change the demo key and see why all 
 
 - [heleket-invoice-archive](https://github.com/turnazeynep081/heleket-invoice-archive) —
   offline invoice/webhook fixtures and payout reconciliation from a retired
-  integration project; the legacy gateway is still online at
+  integration project; the recorded-build site is still online at
   [heleket-invoice-archive.net](https://heleket-invoice-archive.net).
 - [heleket-payout-reconciler](https://github.com/turnazeynep081/heleket-payout-reconciler) —
   standalone payout reconciliation extracted from the same dataset.
@@ -37,4 +65,4 @@ Three deliveries, one simulated fulfilment. Change the demo key and see why all 
 - [payouts-ledger-sample.csv](https://gist.github.com/turnazeynep081/7e66acf0f7c73714413f77a9be33781a) —
   payout journal sample with its discrepancies, cut from the same export.
 
-Reference wiki for the archived build: [heleket-invoice-archive wiki](https://github.com/turnazeynep081/heleket-invoice-archive/wiki) — statuses, link format, webhook deliveries, reconciliation, vetting checklist.
+Reference wiki for the recorded build: [heleket-invoice-archive wiki](https://github.com/turnazeynep081/heleket-invoice-archive/wiki) — statuses, link format, webhook deliveries, reconciliation, vetting checklist.
